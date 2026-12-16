@@ -95,3 +95,7 @@ powershell -ExecutionPolicy Bypass -File tools\run.ps1
 ## Related
 
 [ProjectShift](https://github.com/punitr2007/ProjectShift) is the first game. Built on the [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk).
+
+## License
+
+[MIT](LICENSE) for the code and documentation in this repository. It grants no rights to the game.
