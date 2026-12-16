@@ -1,0 +1,26 @@
+# Game data and anything derived from it: never commit these.
+/game/
+/update/
+/dlc/
+/user/
+*.iso
+*.xex
+*.xexp
+*.bik
+*.bff
+*.pe
+project/generated/
+
+# Third party and build output
+/rexglue-sdk/
+project/out/
+android/native*/
+android/out/
+android/app/build/
+android/app/src/main/jniLibs/
+android/.gradle/
+android/local.properties
+*.apk
+*.so
+*.log
+*.rdc

@@ -1,0 +1,16 @@
+# Need for Speed: SHIFT 2 Unleashed (Xbox 360 Retail + TU v2, Title ID 45410934, Media ID 739C7DC0, Version 0.0.2.4)
+# Function overrides and shims for ReXGlue v0.15.0+
+
+[functions]
+# Tail branch target from 0x82B23400 (continuation of SwitchToFiber body after KeBugCheck(14) at 0x82B2E894)
+"0x82B2E8A0" = { size = 0x40C }
+# 4-byte tail branch thunk for SwitchToFiber -> b 0x82B2E8A0
+"0x82B23400" = { size = 0x4 }
+
+# Xbox 360 XDK cooperative fiber routines (must run via host fiber shims so PPCContext + host stacks swap cleanly)
+[shim]
+ConvertThreadToFiber = 0x82B231E0
+ConvertFiberToThread = 0x82B23270
+CreateFiber = 0x82B232C0
+DeleteFiber = 0x82B233A0
+SwitchToFiber = 0x82B23400
